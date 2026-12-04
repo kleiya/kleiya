@@ -1,0 +1,212 @@
+{
+ "校准题 18/26": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795927668841
+ },
+ "校准题 44": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795927682790
+ },
+ "校准题 45": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795927714411
+ },
+ "校准题 6": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930014094
+ },
+ "校准题 2": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930014141
+ },
+ "校准题 4": {
+  "choice": "no",
+  "hash": "486e454c66f78996b0a47c46f062fb74",
+  "answered_at": 1795930014078
+ },
+ "校准题 3": {
+  "choice": "yes",
+  "hash": "9c28d7faab2741b871fb8b81e674f750",
+  "answered_at": 1795930019301
+ },
+ "校准题 5": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930014158
+ },
+ "校准题 7": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930014122
+ },
+ "校准题 1": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930014043
+ },
+ "校准题 13": {
+  "choice": "yes",
+  "hash": "793c2f2c5efe190a5d43532785eeb643",
+  "answered_at": 1795930019248
+ },
+ "校准题 11": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930019278
+ },
+ "校准题 10": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930019366
+ },
+ "校准题 8": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930019324
+ },
+ "校准题 9": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930019343
+ },
+ "校准题 12": {
+  "choice": "yes",
+  "hash": "7ea967b0b123fc542a45db51dbcee2b5",
+  "answered_at": 1795930019219
+ },
+ "校准题 14": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930024347
+ },
+ "校准题 17": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930024449
+ },
+ "校准题 19": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930024366
+ },
+ "校准题 16": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930024432
+ },
+ "校准题 15": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930024415
+ },
+ "校准题 20": {
+  "choice": "yes",
+  "hash": "fcbe04d978f121393f8e431544aac36b",
+  "answered_at": 1795930024395
+ },
+ "校准题 25": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930028796
+ },
+ "校准题 24": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930028759
+ },
+ "校准题 23": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930028744
+ },
+ "校准题 27": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930028810
+ },
+ "校准题 21": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930024316
+ },
+ "校准题 28": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930028728
+ },
+ "校准题 22": {
+  "choice": "yes",
+  "hash": "fa3da17275bb339d6a6cf76c7391f347",
+  "answered_at": 1795930028697
+ },
+ "校准题 29": {
+  "choice": "yes",
+  "hash": "ac167e0bc2e3e793aac774fdbecb22f9",
+  "answered_at": 1795930028776
+ },
+ "校准题 33": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930035388
+ },
+ "校准题 32": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930035302
+ },
+ "校准题 30": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930035320
+ },
+ "校准题 31": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930035370
+ },
+ "校准题 34": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930035402
+ },
+ "校准题 41": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930039005
+ },
+ "校准题 40": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930038950
+ },
+ "校准题 35": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930035340
+ },
+ "校准题 43": {
+  "choice": "yes",
+  "hash": "6c45b1bbb18fd99eb88f1e2037bb1556",
+  "answered_at": 1795930039038
+ },
+ "校准题 37": {
+  "choice": "yes",
+  "hash": "bf8a2e7585c5c0a1056309b8aad54ae0",
+  "answered_at": 1795930039019
+ },
+ "校准题 42": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930038990
+ },
+ "校准题 36": {
+  "choice": "yes",
+  "hash": "5f2c77e32ac415582ea94162cc930c00",
+  "answered_at": 1795930035353
+ }
+}

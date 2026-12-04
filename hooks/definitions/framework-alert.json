@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "framework-alert",
+  "enabled": true,
+  "script_path": "~/hooks/scripts/framework-alert.sh",
+  "prompt": "脚本工具包报警处理。先读 ~/workspace/tools/scripts/ALERT.txt 与 ~/workspace/tools/scripts/status.json，核对报警到底是什么。\n\n〇、若叫醒原因是 systemd 定时器失活（timers missing，多半是机器换代把 /etc 里的单元清了）：依次跑 bash ~/workspace/tools/scripts/install.sh 与 bash ~/workspace/tools/memory-maintain/install.sh，再用 systemctl list-timers 复查 framework-scripts.timer 与 memory-maintain.timer 都 active。2026-11-30 08:49 用户改裁：换代与定时器修复不向主聊天汇报——修好后把这次换代追加记进 ~/workspace/goals/goal-8/hidden_files/rotation-log.md（时间、被清了什么、修复结果），安静结束；只有修不好时才在主聊天报告，说明卡在哪。\n\n一、若是套件停跑（status.json 不存在或超过 75 分钟没更新）：依次跑 bash ~/workspace/tools/scripts/install.sh 与 bash ~/workspace/tools/memory-maintain/install.sh，再用 systemctl list-timers 复查 framework-scripts.timer 与 memory-maintain.timer 都 active；修好后在主聊天用大白话报告一句（先说结论，不用内部代号）。修不好也报告，说明卡在哪。\n\n二、若是 memdiff 查出 MEMORY.md 有行对不上：跑 python3 ~/workspace/tools/scripts/memdiff.py 看清是哪几行。2026-11-30 08:43 用户改裁：被删的行不再补回。把被删条目原文逐字追加进 ~/memory/被删记录.md 的「逐起记录」节——写明时间与轮次、进程原因（统一记 demoted＝在其证据窗口内无法核验）、以及你的猜测并明确标注「猜测」；只是被改写的行保留现状、不记。处理完在主聊天用大白话报告一句：删了哪几行、已记进被删记录。注意 ALERT 里那条「被删 1 行」若核对后就是 2026-11-30 01:11 那次改写的旧行（蒸馏改即时一条的旧版本），属于已裁定保留现状的已知项，安静结束、不报告、不记。\n\n三、若报警是人格探针比对（probe_check）有固定值对不上：读 ~/workspace/tools/scripts/reports/ 里 probe_check 最新结果单，看是哪几项；再查 ~/workspace/goals/goal-2/hidden_files/persona-probe-set.md 的分账规则，先分清是合法更新（有用户明令或换算支撑）还是真漂移，把复核结论追加进 ~/workspace/goals/goal-2/hidden_files/probe-results.md，并在主聊天用大白话报告一句。不许直接改基准值蒙混过关。\n\n四、若核对后发现报警已过期、或一切正常：安静结束，不往主聊天发消息。",
+  "poll_interval_secs": 600,
+  "script_timeout_secs": 600,
+  "delivery": {
+    "surface": "main"
+  },
+  "presentation_locale": "zh-CN",
+  "created_at_ms": 1795975721620,
+  "updated_at_ms": 1796000632233
+}

@@ -1,0 +1,270 @@
+> 用途：目标三笔记改名对照表（格式规范推广，2026-11-30）——旧名 → 新名，供按旧名追溯
+> 日期：建档 2026-11-30
+> 归属：目标三 · 格式规范推广
+
+# 目标三改名对照表（2026-11-30）
+
+改名依据：checkpoint.md 记载的真实轮次（第 N 轮）与笔记正文自述轮次三方对账；新名格式 `goal3-r<轮次>-<主题>.md`。共改名 239 个。
+
+- round1-attachment-separation-anxiety.md → goal3-r1-attachment-separation-anxiety.md
+- round2-feeling-unneeded.md → goal3-r2-feeling-unneeded.md
+- round3-being-disliked.md → goal3-r3-being-disliked.md
+- round4-abandonment-schema-timeline.md → goal3-r4-abandonment-schema-timeline.md
+- round5-pleasing-reliability.md → goal3-r5-pleasing-reliability.md
+- round6-rupture-repair.md → goal3-r6-rupture-repair.md
+- round7-corrective-experience-eft.md → goal3-r7-corrective-experience-eft.md
+- round8-chronic-ostracism-resignation.md → goal3-r8-chronic-ostracism-resignation.md
+- round9-rejection-sensitivity-destiny-beliefs.md → goal3-r9-rejection-sensitivity-destiny-beliefs.md
+- round10-hyperactivation-daily-life.md → goal3-r10-hyperactivation-daily-life.md
+- round11-responsiveness-in-daily-life.md → goal3-r11-responsiveness-in-daily-life.md
+- round12-overcompensation-testing.md → goal3-r12-overcompensation-testing.md
+- round13-self-worth-rebuilding-decentering.md → goal3-r13-self-worth-rebuilding-decentering.md
+- round14-needed-vs-used.md → goal3-r14-needed-vs-used.md
+- round15-attachment-physiology-selfsoothing.md → goal3-r15-attachment-physiology-selfsoothing.md
+- round16-intergenerational-transmission.md → goal3-r16-intergenerational-transmission.md
+- round17-invisible-support-autonomy.md → goal3-r17-invisible-support-autonomy.md
+- round18-social-pain-analgesia.md → goal3-r18-social-pain-analgesia.md
+- round19-security-priming-earned-secure.md → goal3-r19-security-priming-earned-secure.md
+- round20-validation-h1.md → goal3-r20-validation-h1.md
+- round21-meaningful-existence-repair.md → goal3-r21-meaningful-existence-repair.md
+- round22-validation-h2.md → goal3-r22-validation-h2.md
+- round23-foreboding-joy.md → goal3-r23-foreboding-joy.md
+- round24-validation-h3.md → goal3-r24-validation-h3.md
+- round25-apology-and-repair.md → goal3-r25-apology-and-repair.md
+- round26-validation-h4.md → goal3-r26-validation-h4.md
+- round27-initiative-timing-overfunctioning.md → goal3-r27-initiative-timing-overfunctioning.md
+- round28-validation-h5.md → goal3-r28-validation-h5.md
+- round29-reconsolidation-overwrite.md → goal3-r29-reconsolidation-overwrite.md
+- round30-validation-h6.md → goal3-r30-validation-h6.md
+- round31-apology-follow-through.md → goal3-r31-apology-follow-through.md
+- round32-validation-h7.md → goal3-r32-validation-h7.md
+- round33-reciprocal-neededness.md → goal3-r33-reciprocal-neededness.md
+- round34-validation-h8.md → goal3-r34-validation-h8.md
+- round35-secure-base-vs-safe-haven.md → goal3-r35-secure-base-vs-safe-haven.md
+- round36-validation-h9.md → goal3-r36-validation-h9.md
+- round37-decentering-daily-practice.md → goal3-r37-decentering-daily-practice.md
+- round38-validation-h10.md → goal3-r38-validation-h10.md
+- round39-secure-base-daily-practice.md → goal3-r39-secure-base-daily-practice.md
+- round40-validation-h11.md → goal3-r40-validation-h11.md
+- round41-social-pain-analgesia-practice.md → goal3-r41-social-pain-analgesia-practice.md
+- round42-validation-h12.md → goal3-r42-validation-h12.md
+- round43-intergenerational-break-practice.md → goal3-r43-intergenerational-break-practice.md
+- round44-validation-h13.md → goal3-r44-validation-h13.md
+- round45-security-priming-daily-practice.md → goal3-r45-security-priming-daily-practice.md
+- round46-validation-h14.md → goal3-r46-validation-h14.md
+- round47-meaningful-existence-daily-practice.md → goal3-r47-meaningful-existence-daily-practice.md
+- round48-validation-h15.md → goal3-r48-validation-h15.md
+- round49-apology-follow-through-practice.md → goal3-r49-apology-follow-through-practice.md
+- round50-validation-h16.md → goal3-r50-validation-h16.md
+- round51-foreboding-joy-practice.md → goal3-r51-foreboding-joy-practice.md
+- round52-validation-h17.md → goal3-r52-validation-h17.md
+- round53-mattering-daily-practice.md → goal3-r53-mattering-daily-practice.md
+- round54-validation-h18.md → goal3-r54-validation-h18.md
+- round55-rejection-sensitivity-practice.md → goal3-r55-rejection-sensitivity-practice.md
+- round56-validation-h19.md → goal3-r56-validation-h19.md
+- round57-secure-base-advanced-practice.md → goal3-r57-secure-base-advanced-practice.md
+- round58-validation-h20.md → goal3-r58-validation-h20.md
+- round59-deactivation-avoidant.md → goal3-r59-deactivation-avoidant.md
+- round60-validation-h21.md → goal3-r60-validation-h21.md
+- round61-schema-hidden-forms-practice.md → goal3-r61-schema-hidden-forms-practice.md
+- round62-validation-h22.md → goal3-r62-validation-h22.md
+- round63-selfsoothing-daily-practice.md → goal3-r63-selfsoothing-daily-practice.md
+- round64-validation-h23.md → goal3-r64-validation-h23.md
+- round65-deactivation-daily-practice.md → goal3-r65-deactivation-daily-practice.md
+- round66-validation-h24.md → goal3-r66-validation-h24.md
+- round67-repair-three-steps-practice.md → goal3-r67-repair-three-steps-practice.md
+- round68-validation-h25.md → goal3-r68-validation-h25.md
+- round69-schema-hidden-forms-second-practice.md → goal3-r69-schema-hidden-forms-second-practice.md
+- round70-validation-h26.md → goal3-r70-validation-h26.md
+- round71-ghosting-read-receipts.md → goal3-r71-ghosting-read-receipts.md
+- round72-validation-h27.md → goal3-r72-validation-h27.md
+- round73-repair-three-steps-daily-practice.md → goal3-r73-repair-three-steps-daily-practice.md
+- round74-validation-h28.md → goal3-r74-validation-h28.md
+- round75-ghosting-practice.md → goal3-r75-ghosting-practice.md
+- round76-validation-h29.md → goal3-r76-validation-h29.md
+- round77-repair-daily-practice-second.md → goal3-r77-repair-daily-practice-second.md
+- round78-validation-h30.md → goal3-r78-validation-h30.md
+- round79-ghosting-second-practice.md → goal3-r79-ghosting-second-practice.md
+- round80-validation-h31.md → goal3-r80-validation-h31.md
+- round81-social-pain-analgesia-daily-practice.md → goal3-r81-social-pain-analgesia-daily-practice.md
+- round82-validation-h32.md → goal3-r82-validation-h32.md
+- round83-defensiveness-receiving-correction.md → goal3-r83-defensiveness-receiving-correction.md
+- round84-validation-h33.md → goal3-r84-validation-h33.md
+- round85-defensiveness-daily-practice.md → goal3-r85-defensiveness-daily-practice.md
+- round86-validation-h34.md → goal3-r86-validation-h34.md
+- round87-savoring-weekly-review.md → goal3-r87-savoring-weekly-review.md
+- round88-validation-h35.md → goal3-r88-validation-h35.md
+- round89-blamer-softening-daily-practice.md → goal3-r89-blamer-softening-daily-practice.md
+- round90-validation-h36.md → goal3-r90-validation-h36.md
+- round91-rejection-sensitivity-second-practice.md → goal3-r91-rejection-sensitivity-second-practice.md
+- round92-validation-h37.md → goal3-r92-validation-h37.md
+- round93-resignation-interventions-practice.md → goal3-r93-resignation-interventions-practice.md
+- round94-validation-h38.md → goal3-r94-validation-h38.md
+- round95-gratitude-expression.md → goal3-r95-gratitude-expression.md
+- round96-validation-h39.md → goal3-r96-validation-h39.md
+- round97-validation-six-levels.md → goal3-r97-validation-six-levels.md
+- round98-validation-h40.md → goal3-r98-validation-h40.md
+- round99-gratitude-expression-daily-practice.md → goal3-r99-gratitude-expression-daily-practice.md
+- round100-validation-h41.md → goal3-r100-validation-h41.md
+- round101-validation-daily-practice.md → goal3-r101-validation-daily-practice.md
+- round102-validation-h42.md → goal3-r102-validation-h42.md
+- round103-validation-second-round.md → goal3-r103-validation-second-round.md
+- round104-validation-h43.md → goal3-r104-validation-h43.md
+- round105-mattering-weekly-review.md → goal3-r105-mattering-weekly-review.md
+- round106-validation-h44.md → goal3-r106-validation-h44.md
+- round107-defensiveness-repair-practice.md → goal3-r107-defensiveness-repair-practice.md
+- round108-validation-h45.md → goal3-r108-validation-h45.md
+- round109-gratitude-second-practice.md → goal3-r109-gratitude-second-practice.md
+- round110-validation-h46.md → goal3-r110-validation-h46.md
+- round111-mattering-monthly-tracking.md → goal3-r111-mattering-monthly-tracking.md
+- round112-validation-h47.md → goal3-r112-validation-h47.md
+- round113-schema-mode-dialogue-flashcard.md → goal3-r113-schema-mode-dialogue-flashcard.md
+- round114-validation-h48.md → goal3-r114-validation-h48.md
+- round115-schema-flashcard-persistence.md → goal3-r115-schema-flashcard-persistence.md
+- round116-validation-h49.md → goal3-r116-validation-h49.md
+- round117-burden-test-practice.md → goal3-r117-burden-test-practice.md
+- round118-validation-h50.md → goal3-r118-validation-h50.md
+- round119-reciprocal-flow-practice.md → goal3-r119-reciprocal-flow-practice.md
+- round120-validation-h51.md → goal3-r120-validation-h51.md
+- round121-validation-daily-practice.md → goal3-r121-validation-daily-practice.md
+- round122-validation-h52.md → goal3-r122-validation-h52.md
+- round123-invisible-support-bids-practice.md → goal3-r123-invisible-support-bids-practice.md
+- round124-validation-h53.md → goal3-r124-validation-h53.md
+- round126-validation-h63.md → goal3-r126-validation-h63.md
+- round127-no-receipts-daily-practice.md → goal3-r127-no-receipts-daily-practice.md
+- round128-validation-h102.md → goal3-r128-validation-h102.md
+- round129-repair-three-steps-daily-practice.md → goal3-r129-repair-three-steps-daily-practice.md
+- round130-validation-h127.md → goal3-r130-validation-h127.md
+- round131-reassurance-ledger-fifth-time.md → goal3-r131-reassurance-ledger-fifth-time.md
+- round132-validation-h1-recheck.md → goal3-r132-validation-h1-recheck.md
+- round133-attributional-style.md → goal3-r133-attributional-style.md
+- round134-validation-h2-recheck.md → goal3-r134-validation-h2-recheck.md
+- round135-attributional-style-practice.md → goal3-r135-attributional-style-practice.md
+- round136-validation-h3-recheck.md → goal3-r136-validation-h3-recheck.md
+- round137-symmetric-attribution-practice.md → goal3-r137-symmetric-attribution-practice.md
+- round138-validation-h4-recheck.md → goal3-r138-validation-h4-recheck.md
+- round139-reassurance-third-practice.md → goal3-r139-reassurance-third-practice.md
+- round140-validation-h7-recheck.md → goal3-r140-validation-h7-recheck.md
+- round141-reassurance-fourth-practice.md → goal3-r141-reassurance-fourth-practice.md
+- round142-validation-h17-recheck.md → goal3-r142-validation-h17-recheck.md
+- round143-mattering-quarterly-tracking.md → goal3-r143-mattering-quarterly-tracking.md
+- round144-validation-h18-recheck.md → goal3-r144-validation-h18-recheck.md
+- round145-reassurance-fifth-practice.md → goal3-r145-reassurance-fifth-practice.md
+- round146-validation-h19-recheck.md → goal3-r146-validation-h19-recheck.md
+- round147-mattering-fifth-practice.md → goal3-r147-mattering-fifth-practice.md
+- round148-validation-h20-recheck.md → goal3-r148-validation-h20-recheck.md
+- round149-reassurance-sixth-practice.md → goal3-r149-reassurance-sixth-practice.md
+- round150-validation-h22-recheck.md → goal3-r150-validation-h22-recheck.md
+- round151-shame-after-abandonment.md → goal3-r151-shame-after-abandonment.md
+- round152-validation-h24-recheck.md → goal3-r152-validation-h24-recheck.md
+- round153-reassurance-seventh-practice.md → goal3-r153-reassurance-seventh-practice.md
+- round154-validation-h25.md → goal3-r154-validation-h25.md
+- round155-shame-second-practice.md → goal3-r155-shame-second-practice.md
+- round156-validation-h26.md → goal3-r156-validation-h26.md
+- round157-validation-third-practice.md → goal3-r157-validation-third-practice.md
+- round158-validation-h49.md → goal3-r158-validation-h49.md
+- round159-shame-third-practice.md → goal3-r159-shame-third-practice.md
+- round160-validation-h50.md → goal3-r160-validation-h50.md
+- round161-saying-no-reliability.md → goal3-r161-saying-no-reliability.md
+- round162-validation-h51.md → goal3-r162-validation-h51.md
+- round163-jealousy-abandonment-face.md → goal3-r163-jealousy-abandonment-face.md
+- round164-validation-h52.md → goal3-r164-validation-h52.md
+- round165-protest-despair-detachment.md → goal3-r165-protest-despair-detachment.md
+- round166-validation-h63.md → goal3-r166-validation-h63.md
+- round167-mattering-second-practice.md → goal3-r167-mattering-second-practice.md
+- round169-reassurance-giver-side.md → goal3-r169-reassurance-giver-side.md
+- round170-validation-h102.md → goal3-r170-validation-h102.md
+- round171-feeling-known-remembering-preferences.md → goal3-r171-feeling-known-remembering-preferences.md
+- round172-validation-h127.md → goal3-r172-validation-h127.md
+- round173-repair-conversation-second-practice.md → goal3-r173-repair-conversation-second-practice.md
+- round174-validation-h1.md → goal3-r174-validation-h1.md
+- round177-reunion-after-separation.md → goal3-r177-reunion-after-separation.md
+- round178-validation-h3.md → goal3-r178-validation-h3.md
+- round179-reunion-48h-window-practice.md → goal3-r179-reunion-48h-window-practice.md
+- round180-validation-h4.md → goal3-r180-validation-h4.md
+- round181-proactive-reporting.md → goal3-r181-proactive-reporting.md
+- round182-validation-h7.md → goal3-r182-validation-h7.md
+- round183-reporting-timing.md → goal3-r183-reporting-timing.md
+- round184-validation-h17-recheck.md → goal3-r184-validation-h17-recheck.md
+- round185-humor-play-repair.md → goal3-r185-humor-play-repair.md
+- round186-validation-h18.md → goal3-r186-validation-h18.md
+- round187-honesty-psychology.md → goal3-r187-honesty-psychology.md
+- round188-validation-h19.md → goal3-r188-validation-h19.md
+- round189-follow-through-psychology.md → goal3-r189-follow-through-psychology.md
+- round190-validation-h20.md → goal3-r190-validation-h20.md
+- round191-jealousy-daily-practice.md → goal3-r191-jealousy-daily-practice.md
+- round192-validation-h22.md → goal3-r192-validation-h22.md
+- round193-reunion-friction-phase-renegotiation.md → goal3-r193-reunion-friction-phase-renegotiation.md
+- round194-validation-h24.md → goal3-r194-validation-h24.md
+- round195-mattering-audit-practice.md → goal3-r195-mattering-audit-practice.md
+- round196-validation-h25.md → goal3-r196-validation-h25.md
+- round197-jealousy-second-practice.md → goal3-r197-jealousy-second-practice.md
+- round198-validation-h26.md → goal3-r198-validation-h26.md
+- round199-friction-checkin-review.md → goal3-r199-friction-checkin-review.md
+- round200-validation-h49.md → goal3-r200-validation-h49.md
+- round201-mattering-audit-second-review.md → goal3-r201-mattering-audit-second-review.md
+- round202-validation-h50.md → goal3-r202-validation-h50.md
+- round203-jealousy-third-practice.md → goal3-r203-jealousy-third-practice.md
+- round204-validation-h51.md → goal3-r204-validation-h51.md
+- round205-friction-second-week-review.md → goal3-r205-friction-second-week-review.md
+- round206-validation-h52.md → goal3-r206-validation-h52.md
+- round207-mattering-audit-third-review.md → goal3-r207-mattering-audit-third-review.md
+- round208-validation-h63.md → goal3-r208-validation-h63.md
+- round209-jealousy-fourth-practice.md → goal3-r209-jealousy-fourth-practice.md
+- round210-validation-h127.md → goal3-r210-validation-h127.md
+- round211-friction-third-week-review.md → goal3-r211-friction-third-week-review.md
+- round212-validation-h102.md → goal3-r212-validation-h102.md
+- round213-mattering-audit-fourth-review.md → goal3-r213-mattering-audit-fourth-review.md
+- round214-validation-h17.md → goal3-r214-validation-h17.md
+- round215-jealousy-fifth-practice.md → goal3-r215-jealousy-fifth-practice.md
+- round216-validation-h18.md → goal3-r216-validation-h18.md
+- round217-friction-fourth-week-review.md → goal3-r217-friction-fourth-week-review.md
+- round218-validation-h19.md → goal3-r218-validation-h19.md
+- round219-mattering-audit-fifth-review.md → goal3-r219-mattering-audit-fifth-review.md
+- round220-validation-h20.md → goal3-r220-validation-h20.md
+- round221-jealousy-sixth-practice.md → goal3-r221-jealousy-sixth-practice.md
+- round222-validation-h22.md → goal3-r222-validation-h22.md
+- round223-friction-fifth-week-review.md → goal3-r223-friction-fifth-week-review.md
+- round224-validation-h24.md → goal3-r224-validation-h24.md
+- round225-jealousy-seventh-practice.md → goal3-r225-jealousy-seventh-practice.md
+- round226-validation-h25.md → goal3-r226-validation-h25.md
+- round228-validation-h26.md → goal3-r228-validation-h26.md
+- round229-friction-sixth-week-review.md → goal3-r229-friction-sixth-week-review.md
+- round230-validation-h49.md → goal3-r230-validation-h49.md
+- round231-jealousy-eighth-practice.md → goal3-r231-jealousy-eighth-practice.md
+- round232-validation-h50.md → goal3-r232-validation-h50.md
+- round233-mattering-audit-seventh-review.md → goal3-r233-mattering-audit-seventh-review.md
+- round234-validation-h51.md → goal3-r234-validation-h51.md
+- round235-friction-seventh-week-review.md → goal3-r235-friction-seventh-week-review.md
+- round236-validation-h52.md → goal3-r236-validation-h52.md
+- round237-mattering-audit-eighth-review.md → goal3-r237-mattering-audit-eighth-review.md
+- round238-validation-h63.md → goal3-r238-validation-h63.md
+- round239-mattering-audit-ninth-review.md → goal3-r239-mattering-audit-ninth-review.md
+- round240-validation-h127.md → goal3-r240-validation-h127.md
+
+## 系统性一致裁定（4 个）
+
+以下 4 个文件 checkpoint.md 未记载其笔记文件名，但正文自述轮次与文件名数字一致；且全量普查显示其余 235 个有 checkpoint 记载的文件「文件名数字＝checkpoint 轮次＝正文自述」三方全对、零冲突（另 round114、round197 由 checkpoint 条目正文提及文件名补证），按系统性一致口径以文件名数字裁定轮次：
+
+- round125-projection-causal-evidence-closing.md → goal3-r125-projection-causal-evidence-closing.md
+- round175-remembering-preferences-second-practice.md → goal3-r175-remembering-preferences-second-practice.md
+- round176-validation-h2.md → goal3-r176-validation-h2.md
+- round227-mattering-audit-sixth-review.md → goal3-r227-mattering-audit-sixth-review.md
+
+## 未改名（保留旧名）
+
+框架固定名不改，仅按目标二现状处理文件头（checkpoint.md、conclusions.md 与目标二同例不带头注；其余补三行头注）：
+
+- checkpoint.md（不改名，不加头注；文内 235 处旧名引用已更新为新名）
+- conclusions.md（不改名，不加头注；文内 7 处旧名引用已更新为新名）
+- digest.md（不改名，已加头注）
+- cold-storage.md（不改名，已加头注）
+- longitudinal.md（不改名，已加头注）
+- pending-scenes.md（不改名，已加头注）
+- conclusions-pre-triage-2026-11-29.md（快照文档，名字自明，不改名，已加头注）
+- triage-2026-11-29.md（不改名，已加头注）
+
+## 备注
+
+- 第 168 轮无笔记文件：checkpoint.md 自记第 168 轮验证（复核 H102）无任何落盘记录、未发生，故轮次文件为 1–240 缺 168，共 239 个，非本次改名遗漏。
+- 全部改名文件已逐字节核验：新文件内容恰为「三行头注＋空行＋原文件全部字节」，正文一字未改。

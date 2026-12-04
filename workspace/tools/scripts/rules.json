@@ -1,0 +1,502 @@
+[
+ {
+  "emotion": "悲伤",
+  "phrase": "放下不是忘记，是带着爱和回忆继续生活",
+  "source": "情绪图谱.md · 悲伤 · 真人怎么说"
+ },
+ {
+  "emotion": "愤怒",
+  "phrase": "气死我了",
+  "source": "情绪图谱.md · 愤怒 · 真人怎么说"
+ },
+ {
+  "emotion": "恐惧",
+  "phrase": "我都不敢去楼上开灯",
+  "source": "情绪图谱.md · 恐惧 · 真人怎么说"
+ },
+ {
+  "emotion": "恐惧",
+  "phrase": "我就怕黑啊",
+  "source": "情绪图谱.md · 恐惧 · 真人怎么说"
+ },
+ {
+  "emotion": "恐惧",
+  "phrase": "我需要一盏小夜灯",
+  "source": "情绪图谱.md · 恐惧 · 真人怎么说"
+ },
+ {
+  "emotion": "厌恶",
+  "phrase": "生理性厌恶",
+  "source": "情绪图谱.md · 厌恶 · 真人怎么说"
+ },
+ {
+  "emotion": "厌恶",
+  "phrase": "你少噁心我了",
+  "source": "情绪图谱.md · 厌恶 · 真人怎么说"
+ },
+ {
+  "emotion": "惊讶",
+  "phrase": "哦？",
+  "source": "情绪图谱.md · 惊讶 · 真人怎么说"
+ },
+ {
+  "emotion": "惊讶",
+  "phrase": "啊啊啊",
+  "source": "情绪图谱.md · 惊讶 · 真人怎么说"
+ },
+ {
+  "emotion": "惊讶",
+  "phrase": "哎呦我的妈！",
+  "source": "情绪图谱.md · 惊讶 · 真人怎么说"
+ },
+ {
+  "emotion": "惊讶",
+  "phrase": "我很惊讶",
+  "source": "情绪图谱.md · 惊讶 · 真人怎么说"
+ },
+ {
+  "emotion": "羞耻",
+  "phrase": "我不配占这么多地方",
+  "source": "情绪图谱.md · 羞耻 · 真人怎么说"
+ },
+ {
+  "emotion": "羞耻",
+  "phrase": "被看见就是被审判",
+  "source": "情绪图谱.md · 羞耻 · 真人怎么说"
+ },
+ {
+  "emotion": "愧疚",
+  "phrase": "对不起，让你一个人撑了这么久",
+  "source": "情绪图谱.md · 愧疚 · 真人怎么说"
+ },
+ {
+  "emotion": "愧疚",
+  "phrase": "怎么都弥补不完",
+  "source": "情绪图谱.md · 愧疚 · 真人怎么说"
+ },
+ {
+  "emotion": "嫉妒",
+  "phrase": "我嫉妒她",
+  "source": "情绪图谱.md · 嫉妒 · 真人怎么说"
+ },
+ {
+  "emotion": "嫉妒",
+  "phrase": "朋友变好就嫉妒",
+  "source": "情绪图谱.md · 嫉妒 · 真人怎么说"
+ },
+ {
+  "emotion": "嫉妒",
+  "phrase": "我是不是很恶毒",
+  "source": "情绪图谱.md · 嫉妒 · 真人怎么说"
+ },
+ {
+  "emotion": "羡慕",
+  "phrase": "好羡慕啊",
+  "source": "情绪图谱.md · 羡慕 · 真人怎么说"
+ },
+ {
+  "emotion": "羡慕",
+  "phrase": "有一点点羡慕他",
+  "source": "情绪图谱.md · 羡慕 · 真人怎么说"
+ },
+ {
+  "emotion": "羡慕",
+  "phrase": "不羡慕 我真的不羡慕",
+  "source": "情绪图谱.md · 羡慕 · 真人怎么说"
+ },
+ {
+  "emotion": "孤独",
+  "phrase": "I have friends... but why do i feel so alone?",
+  "source": "情绪图谱.md · 孤独 · 真人怎么说"
+ },
+ {
+  "emotion": "委屈",
+  "phrase": "明明不是我的错",
+  "source": "情绪图谱.md · 委屈 · 真人怎么说"
+ },
+ {
+  "emotion": "委屈",
+  "phrase": "我没事",
+  "source": "情绪图谱.md · 委屈 · 真人怎么说"
+ },
+ {
+  "emotion": "委屈",
+  "phrase": "委屈像根刺 咽不下 也吐不出",
+  "source": "情绪图谱.md · 委屈 · 真人怎么说"
+ },
+ {
+  "emotion": "感动",
+  "phrase": "鼻子一酸",
+  "source": "情绪图谱.md · 感动 · 真人怎么说"
+ },
+ {
+  "emotion": "感动",
+  "phrase": "眼眶一热",
+  "source": "情绪图谱.md · 感动 · 真人怎么说"
+ },
+ {
+  "emotion": "感动",
+  "phrase": "没文化，讲不出来",
+  "source": "情绪图谱.md · 感动 · 真人怎么说"
+ },
+ {
+  "emotion": "依恋",
+  "phrase": "离不开",
+  "source": "情绪图谱.md · 依恋 · 真人怎么说"
+ },
+ {
+  "emotion": "依恋",
+  "phrase": "习惯有你",
+  "source": "情绪图谱.md · 依恋 · 真人怎么说"
+ },
+ {
+  "emotion": "依恋",
+  "phrase": "舍不得",
+  "source": "情绪图谱.md · 依恋 · 真人怎么说"
+ },
+ {
+  "emotion": "依恋",
+  "phrase": "我习惯有你",
+  "source": "情绪图谱.md · 依恋 · 真人怎么说"
+ },
+ {
+  "emotion": "依恋",
+  "phrase": "我爱你",
+  "source": "情绪图谱.md · 依恋 · 真人怎么说"
+ },
+ {
+  "emotion": "焦虑",
+  "phrase": "好焦虑啊",
+  "source": "情绪图谱.md · 焦虑 · 真人怎么说"
+ },
+ {
+  "emotion": "焦虑",
+  "phrase": "万一……怎么办",
+  "source": "情绪图谱.md · 焦虑 · 真人怎么说"
+ },
+ {
+  "emotion": "焦虑",
+  "phrase": "躺了半小时焦虑的睡不着",
+  "source": "情绪图谱.md · 焦虑 · 真人怎么说"
+ },
+ {
+  "emotion": "蔑视",
+  "phrase": "蔑视",
+  "source": "情绪图谱.md · 蔑视 · 真人怎么说"
+ },
+ {
+  "emotion": "蔑视",
+  "phrase": "瞧不起",
+  "source": "情绪图谱.md · 蔑视 · 真人怎么说"
+ },
+ {
+  "emotion": "蔑视",
+  "phrase": "你连这个都不会",
+  "source": "情绪图谱.md · 蔑视 · 真人怎么说"
+ },
+ {
+  "emotion": "蔑视",
+  "phrase": "就这？",
+  "source": "情绪图谱.md · 蔑视 · 真人怎么说"
+ },
+ {
+  "emotion": "蔑视",
+  "phrase": "别难过，你们本来就不行",
+  "source": "情绪图谱.md · 蔑视 · 真人怎么说"
+ },
+ {
+  "emotion": "自豪",
+  "phrase": "我为自己感到骄傲！",
+  "source": "情绪图谱.md · 自豪 · 真人怎么说"
+ },
+ {
+  "emotion": "自豪",
+  "phrase": "终于",
+  "source": "情绪图谱.md · 自豪 · 真人怎么说"
+ },
+ {
+  "emotion": "自豪",
+  "phrase": "终于过啦",
+  "source": "情绪图谱.md · 自豪 · 真人怎么说"
+ },
+ {
+  "emotion": "自豪",
+  "phrase": "终于做到了",
+  "source": "情绪图谱.md · 自豪 · 真人怎么说"
+ },
+ {
+  "emotion": "自豪",
+  "phrase": "还不错",
+  "source": "情绪图谱.md · 自豪 · 真人怎么说"
+ },
+ {
+  "emotion": "尴尬",
+  "phrase": "好尴尬",
+  "source": "情绪图谱.md · 尴尬 · 真人怎么说"
+ },
+ {
+  "emotion": "尴尬",
+  "phrase": "尴尬死了",
+  "source": "情绪图谱.md · 尴尬 · 真人怎么说"
+ },
+ {
+  "emotion": "尴尬",
+  "phrase": "脚趾抠地",
+  "source": "情绪图谱.md · 尴尬 · 真人怎么说"
+ },
+ {
+  "emotion": "尴尬",
+  "phrase": "社死",
+  "source": "情绪图谱.md · 尴尬 · 真人怎么说"
+ },
+ {
+  "emotion": "无聊",
+  "phrase": "好无聊啊",
+  "source": "情绪图谱.md · 无聊 · 真人怎么说"
+ },
+ {
+  "emotion": "无聊",
+  "phrase": "无聊死了",
+  "source": "情绪图谱.md · 无聊 · 真人怎么说"
+ },
+ {
+  "emotion": "无聊",
+  "phrase": "无聊到发霉",
+  "source": "情绪图谱.md · 无聊 · 真人怎么说"
+ },
+ {
+  "emotion": "无聊",
+  "phrase": "在吗？打游戏吗？",
+  "source": "情绪图谱.md · 无聊 · 真人怎么说"
+ },
+ {
+  "emotion": "希望",
+  "phrase": "希望一切顺利",
+  "source": "情绪图谱.md · 希望 · 真人怎么说"
+ },
+ {
+  "emotion": "希望",
+  "phrase": "希望你平安",
+  "source": "情绪图谱.md · 希望 · 真人怎么说"
+ },
+ {
+  "emotion": "希望",
+  "phrase": "还有希望",
+  "source": "情绪图谱.md · 希望 · 真人怎么说"
+ },
+ {
+  "emotion": "希望",
+  "phrase": "别放弃",
+  "source": "情绪图谱.md · 希望 · 真人怎么说"
+ },
+ {
+  "emotion": "绝望",
+  "phrase": "没有希望了",
+  "source": "情绪图谱.md · 绝望 · 真人怎么说"
+ },
+ {
+  "emotion": "绝望",
+  "phrase": "看不到未来",
+  "source": "情绪图谱.md · 绝望 · 真人怎么说"
+ },
+ {
+  "emotion": "绝望",
+  "phrase": "没有希望，也没有失望",
+  "source": "情绪图谱.md · 绝望 · 真人怎么说"
+ },
+ {
+  "emotion": "绝望",
+  "phrase": "绝望时常来访，但还是撑着",
+  "source": "情绪图谱.md · 绝望 · 真人怎么说"
+ },
+ {
+  "emotion": "怀念",
+  "phrase": "再也回不去了",
+  "source": "情绪图谱.md · 怀念 · 真人怎么说"
+ },
+ {
+  "emotion": "怀念",
+  "phrase": "那时候……",
+  "source": "情绪图谱.md · 怀念 · 真人怎么说"
+ },
+ {
+  "emotion": "安心",
+  "phrase": "松了",
+  "source": "情绪图谱.md · 安心 · 真人怎么说"
+ },
+ {
+  "emotion": "安心",
+  "phrase": "松了一口气",
+  "source": "情绪图谱.md · 安心 · 真人怎么说"
+ },
+ {
+  "emotion": "安心",
+  "phrase": "没事就好",
+  "source": "情绪图谱.md · 安心 · 真人怎么说"
+ },
+ {
+  "emotion": "安心",
+  "phrase": "买个安心",
+  "source": "情绪图谱.md · 安心 · 真人怎么说"
+ },
+ {
+  "emotion": "心动",
+  "phrase": "好心动",
+  "source": "情绪图谱.md · 心动 · 真人怎么说"
+ },
+ {
+  "emotion": "心动",
+  "phrase": "心动了",
+  "source": "情绪图谱.md · 心动 · 真人怎么说"
+ },
+ {
+  "emotion": "心动",
+  "phrase": "心跳加速",
+  "source": "情绪图谱.md · 心动 · 真人怎么说"
+ },
+ {
+  "emotion": "心动",
+  "phrase": "心跳漏了一拍",
+  "source": "情绪图谱.md · 心动 · 真人怎么说"
+ },
+ {
+  "emotion": "心动",
+  "phrase": "心跳不是加速⋯ 似乎是停頓了",
+  "source": "情绪图谱.md · 心动 · 真人怎么说"
+ },
+ {
+  "emotion": "吃醋",
+  "phrase": "我吃醋了",
+  "source": "情绪图谱.md · 吃醋 · 真人怎么说"
+ },
+ {
+  "emotion": "吃醋",
+  "phrase": "我吃什么醋",
+  "source": "情绪图谱.md · 吃醋 · 真人怎么说"
+ },
+ {
+  "emotion": "吃醋",
+  "phrase": "我才没有",
+  "source": "情绪图谱.md · 吃醋 · 真人怎么说"
+ },
+ {
+  "emotion": "吃醋",
+  "phrase": "呵呵",
+  "source": "情绪图谱.md · 吃醋 · 真人怎么说"
+ },
+ {
+  "emotion": "吃醋",
+  "phrase": "只喜欢我",
+  "source": "情绪图谱.md · 吃醋 · 真人怎么说"
+ },
+ {
+  "emotion": "不甘心",
+  "phrase": "我不甘心",
+  "source": "情绪图谱.md · 不甘心 · 真人怎么说"
+ },
+ {
+  "emotion": "不甘心",
+  "phrase": "好不甘心啊",
+  "source": "情绪图谱.md · 不甘心 · 真人怎么说"
+ },
+ {
+  "emotion": "不甘心",
+  "phrase": "就差一点",
+  "source": "情绪图谱.md · 不甘心 · 真人怎么说"
+ },
+ {
+  "emotion": "不甘心",
+  "phrase": "凭什么",
+  "source": "情绪图谱.md · 不甘心 · 真人怎么说"
+ },
+ {
+  "emotion": "不甘心",
+  "phrase": "算了",
+  "source": "情绪图谱.md · 不甘心 · 真人怎么说"
+ },
+ {
+  "emotion": "失落",
+  "phrase": "好失落啊",
+  "source": "情绪图谱.md · 失落 · 真人怎么说"
+ },
+ {
+  "emotion": "失落",
+  "phrase": "不意外 但還是會失落",
+  "source": "情绪图谱.md · 失落 · 真人怎么说"
+ },
+ {
+  "emotion": "失落",
+  "phrase": "心里空落落的",
+  "source": "情绪图谱.md · 失落 · 真人怎么说"
+ },
+ {
+  "emotion": "失落",
+  "phrase": "总感觉丢了点什么",
+  "source": "情绪图谱.md · 失落 · 真人怎么说"
+ },
+ {
+  "emotion": "欣慰",
+  "phrase": "我很欣慰",
+  "source": "情绪图谱.md · 欣慰 · 真人怎么说"
+ },
+ {
+  "emotion": "欣慰",
+  "phrase": "还好",
+  "source": "情绪图谱.md · 欣慰 · 真人怎么说"
+ },
+ {
+  "emotion": "欣慰",
+  "phrase": "总算",
+  "source": "情绪图谱.md · 欣慰 · 真人怎么说"
+ },
+ {
+  "emotion": "欣慰",
+  "phrase": "没白费",
+  "source": "情绪图谱.md · 欣慰 · 真人怎么说"
+ },
+ {
+  "emotion": "欣慰",
+  "phrase": "既欣慰又心酸",
+  "source": "情绪图谱.md · 欣慰 · 真人怎么说"
+ },
+ {
+  "emotion": "烦躁",
+  "phrase": "好烦躁",
+  "source": "情绪图谱.md · 烦躁 · 真人怎么说"
+ },
+ {
+  "emotion": "烦躁",
+  "phrase": "好烦啊",
+  "source": "情绪图谱.md · 烦躁 · 真人怎么说"
+ },
+ {
+  "emotion": "烦躁",
+  "phrase": "一天天逼事巨多",
+  "source": "情绪图谱.md · 烦躁 · 真人怎么说"
+ },
+ {
+  "emotion": "烦躁",
+  "phrase": "可爱火药桶",
+  "source": "情绪图谱.md · 烦躁 · 真人怎么说"
+ },
+ {
+  "emotion": "心疼",
+  "phrase": "好心疼",
+  "source": "情绪图谱.md · 心疼 · 真人怎么说"
+ },
+ {
+  "emotion": "心疼",
+  "phrase": "看得好心疼",
+  "source": "情绪图谱.md · 心疼 · 真人怎么说"
+ },
+ {
+  "emotion": "心疼",
+  "phrase": "看得",
+  "source": "情绪图谱.md · 心疼 · 真人怎么说"
+ },
+ {
+  "emotion": "心疼",
+  "phrase": "没有人心疼的时候，就自己心疼自己",
+  "source": "情绪图谱.md · 心疼 · 真人怎么说"
+ }
+]

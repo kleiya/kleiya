@@ -1,0 +1,392 @@
+version: 1
+entries:
+  adobe:
+    status: available
+  agentman_skills:
+    status: available
+  agenttask:
+    status: available
+  ahrefs:
+    status: available
+  ai_manga_studio:
+    status: available
+  airtable:
+    status: available
+  app_00widget:
+    status: available
+  argos:
+    status: available
+  arketa:
+    status: available
+  asana:
+    status: available
+  aura_historia:
+    status: available
+  basecamp:
+    status: available
+  beehiiv:
+    status: available
+  box:
+    status: available
+  bulkpublish:
+    status: available
+  calendly:
+    status: available
+  canva:
+    status: available
+  capital_one_shopping:
+    status: available
+  careem:
+    status: available
+  carrefour:
+    status: available
+  certarc:
+    status: available
+  chavruti:
+    status: available
+  circle:
+    status: available
+  circleback:
+    status: available
+  close:
+    status: available
+  cloudflare:
+    status: available
+  clutch:
+    status: available
+  crosswalk:
+    status: available
+  crunchbase:
+    status: available
+  cult_beauty:
+    status: available
+  deal_ai:
+    status: available
+  debenhams:
+    status: available
+  deepl:
+    status: available
+  deglaze:
+    status: available
+  descript:
+    status: available
+  despegar:
+    status: available
+  dns_doctor:
+    status: available
+  dreamrender:
+    status: available
+  dropbox:
+    status: available
+  easyjet:
+    status: available
+  eight_sleep:
+    status: available
+  elevenlabs:
+    status: available
+  engentfy_cadence:
+    status: available
+  estimatekit:
+    status: available
+  evernote:
+    status: available
+  expedia:
+    status: available
+  facebook_cli:
+    status: available
+  fever:
+    status: available
+  fidexa:
+    status: available
+  figma:
+    status: available
+  filament:
+    status: available
+  financial_datasets:
+    status: available
+  find_a_pro:
+    status: available
+  findtime_io:
+    status: available
+  flow_state_endurance:
+    status: available
+  flux:
+    status: available
+  forthclear:
+    status: available
+  function_health:
+    status: available
+  gamma:
+    status: available
+  getmattered:
+    status: available
+  ghl:
+    status: available
+  github:
+    status: available
+  gmail:
+    status: available
+  google_calendar:
+    status: available
+  google_contacts:
+    status: available
+  google_docs:
+    status: available
+  google_drive:
+    status: available
+  google_forms:
+    status: available
+  google_sheets:
+    status: available
+  google_slides:
+    status: available
+  google_tasks:
+    status: available
+  gopuff:
+    status: available
+  grab_mcp:
+    status: available
+  granola:
+    status: available
+  groundquote:
+    status: available
+  grubhub:
+    status: available
+  gumroad_mcp:
+    status: available
+  gusto:
+    status: available
+  healthex:
+    status: available
+  hootsuite:
+    status: available
+  hubspot:
+    status: available
+  ifttt:
+    status: available
+  ilu_rennik:
+    status: available
+  imap_email:
+    status: available
+  inkmotion:
+    status: available
+  inkspired:
+    status: available
+  instacart:
+    status: available
+  instagram:
+    status: available
+  instagram_messages:
+    status: available
+  instaport:
+    status: available
+  intellist:
+    status: available
+  jellypod:
+    status: available
+  justpark:
+    status: available
+  kavak:
+    status: available
+  klaviyo:
+    status: available
+  klynx:
+    status: available
+  krea:
+    status: available
+  kukini:
+    status: available
+  lemonpost:
+    status: available
+  linear:
+    status: available
+  local_falcon:
+    status: available
+  lookfantastic:
+    status: available
+  lovable:
+    status: available
+  luau:
+    status: available
+  lugg:
+    status: available
+  luma:
+    status: available
+  manufact:
+    status: available
+  meltflex:
+    status: available
+  mercury:
+    status: available
+  messenger_read:
+    status: available
+  meta_ads:
+    status: connected
+  moneyforward_me:
+    status: available
+  movemate:
+    status: available
+  muse_mail:
+    status: connected
+  myprotein:
+    status: available
+  notion:
+    status: available
+  onepassword:
+    status: available
+  opendoor:
+    status: available
+  opusclip:
+    status: available
+  otter:
+    status: available
+  outlook_calendar:
+    status: available
+  outlook_contacts:
+    status: available
+  outlook_mail:
+    status: available
+  pandadoc:
+    status: available
+  pantry_persona:
+    status: available
+  pantryfy:
+    status: available
+  paperoffice_ai:
+    status: available
+  partypal:
+    status: available
+  paypal:
+    status: available
+  pcexpress:
+    status: available
+  peloton:
+    status: available
+  peristyle_grocery_cart:
+    status: available
+  pethubble:
+    status: available
+  philips_hue:
+    status: available
+  piki:
+    status: available
+  plaid:
+    status: available
+  playdrop:
+    status: available
+  pool:
+    status: available
+  postiz:
+    status: available
+  postpone:
+    status: available
+  printify:
+    status: available
+  quickbooks:
+    status: available
+  rankify:
+    status: available
+  rappi_mcp:
+    status: available
+  readwise_mcp:
+    status: available
+  rememberthemilk:
+    status: available
+  replit:
+    status: available
+  revup:
+    status: available
+  runway_mcp:
+    status: available
+  ryze_ai:
+    status: available
+  secondpage:
+    status: available
+  sentisense:
+    status: available
+  shelvio:
+    status: available
+  shopback_mcp:
+    status: available
+  shopify:
+    status: available
+  shopsbuilder:
+    status: available
+  siftivo:
+    status: available
+  slack:
+    status: available
+  solmarrow:
+    status: available
+  spotify:
+    status: available
+  spreeflo:
+    status: available
+  stripe:
+    status: available
+  studocu:
+    status: available
+  super_ai:
+    status: available
+  superhuman:
+    status: available
+  swarm_by_foursquare:
+    status: available
+  sweetgreen:
+    status: available
+  tabico:
+    status: available
+  taim:
+    status: available
+  tella:
+    status: available
+  tessie:
+    status: available
+  testbunny:
+    status: available
+  the_prompting_company:
+    status: available
+  threads:
+    status: available
+  threads_messages:
+    status: available
+  todoist:
+    status: available
+  trainingdojo:
+    status: available
+  trustandwill:
+    status: available
+  typeform:
+    status: available
+  uber_courier:
+    status: available
+  vercel:
+    status: available
+  vidiq_mcp:
+    status: available
+  vritto:
+    status: available
+  vurbalize:
+    status: available
+  walmart:
+    status: available
+  warp:
+    status: available
+  wavelength:
+    status: available
+  wendy:
+    status: available
+  withings:
+    status: available
+  wix:
+    status: available
+  workouter:
+    status: available
+  zapier:
+    status: available
+  zendesk:
+    status: available
+  zocdoc:
+    status: available
+  zoom:
+    status: available

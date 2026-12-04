@@ -1,0 +1,138 @@
+{
+ "suite_time": "2026-12-04T07:00:05.972754",
+ "items": {
+  "watchdog": {
+   "time": "2026-12-04T07:00:05.972768",
+   "ok": true,
+   "rc": 0,
+   "status": "ok",
+   "counts": {
+    "timers": 2,
+    "active": 2
+   },
+   "note": "status=ok timers={'memory-maintain.timer': {'was_active': True, 'repaired': False, 'now_active': True}, 'framework-scrip",
+   "sheet_time": "2026-12-04T07:00:06.041514"
+  },
+  "memdiff": {
+   "time": "2026-12-04T07:00:06.125324",
+   "ok": true,
+   "rc": 0,
+   "status": "ok",
+   "counts": {
+    "backup_lines": 96,
+    "current_lines": 97,
+    "deleted": 0,
+    "added": 1
+   },
+   "note": "status=ok backup_lines=96 current_lines=97 deleted=0 added=1",
+   "sheet_time": "2026-12-04T07:00:06.185729"
+  },
+  "metrics_check": {
+   "time": "2026-12-04T07:00:06.379512",
+   "ok": true,
+   "rc": 0,
+   "status": "ok",
+   "counts": {
+    "goals": 6,
+    "mismatches": 0,
+    "skipped_by_design": [
+     "goal-7"
+    ]
+   },
+   "note": "status=ok mismatches=0 warnings=0",
+   "sheet_time": "2026-12-04T07:00:06.426957"
+  },
+  "review_cap_check": {
+   "time": "2026-12-04T07:00:06.536902",
+   "ok": true,
+   "rc": 0,
+   "status": "warn",
+   "counts": {
+    "flagged": 8
+   },
+   "note": "status=warn flagged=8 warnings=0",
+   "sheet_time": "2026-12-04T07:00:06.586547"
+  },
+  "format_lint": {
+   "time": "2026-12-04T07:00:06.607874",
+   "ok": true,
+   "rc": 0,
+   "status": "warn",
+   "counts": {
+    "old_names": 0,
+    "no_header": 19,
+    "readme_unlisted": 3938,
+    "readme_stale": 39
+   },
+   "note": "status=warn old_names=0 no_header=19 readme_unlisted=3938 readme_stale=39",
+   "sheet_time": "2026-12-04T07:00:06.656109"
+  },
+  "answers_diff": {
+   "time": "2026-12-04T07:00:08.681691",
+   "ok": true,
+   "rc": 0,
+   "status": "ok",
+   "counts": {
+    "questions": 57,
+    "answered": 42,
+    "unanswered": 15,
+    "log_details": 42,
+    "log_compared": 29,
+    "log_rate": 93.1,
+    "conflicts": 0,
+    "unmatched": 1
+   },
+   "note": "status=ok counts={'questions': 57, 'answered': 42, 'unanswered': 15, 'log_details': 42, 'log_compared': 29, 'log_rate': ",
+   "sheet_time": "2026-12-04T07:00:08.738944"
+  },
+  "silence_calc": {
+   "time": "2026-12-04T07:00:08.779324",
+   "ok": true,
+   "rc": 0,
+   "status": "ok",
+   "counts": null,
+   "note": "{\"script\": \"silence_calc\", \"time\": \"2026-12-04T15:00:08.828397+08:00\", \"status\": \"ok\", \"warnings\": [], \"last_seen\": \"202",
+   "sheet_time": "2026-12-04T15:00:08.828397+08:00"
+  },
+  "probe_check": {
+   "time": "2026-12-04T07:00:08.839438",
+   "ok": true,
+   "rc": 0,
+   "status": "ok",
+   "counts": {
+    "checked": 6,
+    "matched": 6,
+    "mismatched": 0,
+    "single_point": 1
+   },
+   "note": "{\"script\": \"probe_check\", \"time\": \"2026-12-04T15:00:08.879358+08:00\", \"status\": \"ok\", \"warnings\": [], \"counts\": {\"checke",
+   "sheet_time": "2026-12-04T15:00:08.879358+08:00"
+  },
+  "drift_check": {
+   "time": "2026-12-04T07:00:08.894160",
+   "ok": true,
+   "rc": 0,
+   "status": "ok",
+   "counts": {
+    "days": 5,
+    "alarmed": 0
+   },
+   "note": "{\"script\": \"drift_check\", \"time\": \"2026-12-04T15:00:08.936765+08:00\", \"status\": \"ok\", \"warnings\": [], \"counts\": {\"days\":",
+   "sheet_time": "2026-12-04T15:00:08.936765+08:00"
+  },
+  "supervisor": {
+   "time": "2026-12-04T07:00:09.117542",
+   "ok": true,
+   "rc": 0,
+   "status": "ok",
+   "counts": {
+    "scripts": 9,
+    "problems": 0,
+    "pendings": 2
+   },
+   "note": "status=ok problems=0 pendings=2",
+   "sheet_time": "2026-12-04T07:00:09.165571"
+  }
+ },
+ "alerts": []
+}

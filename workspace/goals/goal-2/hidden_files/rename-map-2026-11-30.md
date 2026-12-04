@@ -1,0 +1,223 @@
+> 用途：目标二笔记改名对照表（格式规范试点，2026-11-30）——旧名 → 新名，供按旧名追溯
+> 日期：建档 2026-11-30
+> 归属：目标二 · 格式规范试点
+
+# 目标二改名对照表（2026-11-30）
+
+改名依据：checkpoint.md 记载的真实轮次（第 N 轮）；新名格式 `goal2-r<轮次>-<主题>.md`。共改名 163 个。
+
+- round6-crossfield-leak-check.md → goal2-r1-crossfield-leak-check.md
+- round6b-crossfield-leak-attribution.md → goal2-r2-crossfield-leak-attribution.md
+- round6d-arpm-close-read.md → goal2-r3-arpm-close-read.md
+- round6e-appendix-close-read.md → goal2-r4-appendix-close-read.md
+- round6f-mreval-scoring.md → goal2-r5-mreval-scoring.md
+- round6g-personaforge-close-read.md → goal2-r6-personaforge-close-read.md
+- round6h-personaforge-appendix.md → goal2-r7-personaforge-appendix.md
+- round6i-mentor-appendix-a.md → goal2-r8-mentor-appendix-a.md
+- round6j-gizclaw-dwsy.md → goal2-r9-gizclaw-dwsy.md
+- round6k-trigger-trial-bq2.md → goal2-r10-trigger-trial-bq2.md
+- round6l-trigger-trial-v2.md → goal2-r11-trigger-trial-v2.md
+- round6m-trigger-trial-v3.md → goal2-r12-trigger-trial-v3.md
+- round6n-trigger-trial-v4.md → goal2-r13-trigger-trial-v4.md
+- round6o-trigger-trial-v5.md → goal2-r14-trigger-trial-v5.md
+- round6p-trigger-trial-v6.md → goal2-r15-trigger-trial-v6.md
+- round6q-validation-h1.md → goal2-r16-validation-h1.md
+- round6r-trigger-trial-v7.md → goal2-r17-trigger-trial-v7.md
+- round6s-validation-h1-2.md → goal2-r18-validation-h1-2.md
+- round6t-trigger-trial-v8.md → goal2-r19-trigger-trial-v8.md
+- round6u-validation-h5.md → goal2-r20-validation-h5.md
+- round6v-trigger-trial-v9.md → goal2-r21-trigger-trial-v9.md
+- round6w-validation-h2.md → goal2-r22-validation-h2.md
+- round6x-trigger-trial-v10.md → goal2-r23-trigger-trial-v10.md
+- round6y-validation-h3.md → goal2-r24-validation-h3.md
+- round6z-trigger-trial-v11.md → goal2-r25-trigger-trial-v11.md
+- round6aa-validation-h4.md → goal2-r26-validation-h4.md
+- round6ab-trigger-trial-v12.md → goal2-r27-trigger-trial-v12.md
+- round6ac-validation-h6.md → goal2-r28-validation-h6.md
+- round6ad-production-h14-nonkeyword.md → goal2-r29-production-h14-nonkeyword.md
+- round6ae-validation-h7.md → goal2-r30-validation-h7.md
+- round6af-ccr-check-bq1.md → goal2-r31-ccr-check-bq1.md
+- round6ah-validation-h8.md → goal2-r32-validation-h8.md
+- round6ai-intentdelta-fulltext.md → goal2-r33-intentdelta-fulltext.md
+- round6aj-validation-h9.md → goal2-r34-validation-h9.md
+- round6ak-production-h21-pilot.md → goal2-r35-production-h21-pilot.md
+- round6al-validation-h10.md → goal2-r36-validation-h10.md
+- round6am-production-h22-pilot.md → goal2-r37-production-h22-pilot.md
+- round6an-validation-h11.md → goal2-r38-validation-h11.md
+- round6ao-validation-h12.md → goal2-r39-validation-h12.md
+- round6ap-production-h26-reregister.md → goal2-r40-production-h26-reregister.md
+- round6aq-production-h20-pilot.md → goal2-r41-production-h20-pilot.md
+- round6ar-validation-h13.md → goal2-r42-validation-h13.md
+- round6as-validation-h14.md → goal2-r43-validation-h14.md
+- round6at-production-h20-bh20.md → goal2-r44-production-h20-bh20.md
+- round6au-production-h21-bh21.md → goal2-r45-production-h21-bh21.md
+- round6av-validation-h15.md → goal2-r46-validation-h15.md
+- round6aw-validation-h16.md → goal2-r47-validation-h16.md
+- round6ax-production-h21b-bh21b.md → goal2-r48-production-h21b-bh21b.md
+- round6ay-validation-h17.md → goal2-r49-validation-h17.md
+- round6az-validation-h18.md → goal2-r50-validation-h18.md
+- round6ba-production-ccr-pool-expansion.md → goal2-r51-production-ccr-pool-expansion.md
+- round6bb-validation-h19.md → goal2-r52-validation-h19.md
+- round6bc-av1-trigger-trial.md → goal2-r53-av1-trigger-trial.md
+- round6bd-validation-h20.md → goal2-r54-validation-h20.md
+- round6be-av1-blind-test-1.md → goal2-r55-av1-blind-test-1.md
+- round6bf-validation-h21.md → goal2-r56-validation-h21.md
+- round6bg-production-h21-bh21-full.md → goal2-r57-production-h21-bh21-full.md
+- round6bh-validation-h22.md → goal2-r58-validation-h22.md
+- round6bi-av1-blind-test-2.md → goal2-r59-av1-blind-test-2.md
+- round6bj-validation-h23.md → goal2-r60-validation-h23.md
+- round6bk-av1-blind-test-3.md → goal2-r61-av1-blind-test-3.md
+- round6bl-validation-h24.md → goal2-r62-validation-h24.md
+- round6bm-av1-blind-test-4.md → goal2-r63-av1-blind-test-4.md
+- round6bn-validation-h25.md → goal2-r64-validation-h25.md
+- round6bo-av1-blind-test-5.md → goal2-r65-av1-blind-test-5.md
+- round6bp-validation-h26.md → goal2-r66-validation-h26.md
+- round6bq-av1-blind-test-6.md → goal2-r67-av1-blind-test-6.md
+- round6br-validation-h27.md → goal2-r68-validation-h27.md
+- round6bs-bw9-rerate-batch4.md → goal2-r69-bw9-rerate-batch4.md
+- round6bt-validation-h28.md → goal2-r70-validation-h28.md
+- round6bu-bw13-rerate-batch6.md → goal2-r71-bw13-rerate-batch6.md
+- round6bv-validation-h29.md → goal2-r72-validation-h29.md
+- round6bw-validation-h48.md → goal2-r73-validation-h48.md
+- round6bx-validation-h49.md → goal2-r74-validation-h49.md
+- round6by-validation-h30.md → goal2-r75-validation-h30.md
+- round6bz-validation-h31.md → goal2-r76-validation-h31.md
+- round6ca-validation-h32.md → goal2-r77-validation-h32.md
+- round6cb-validation-h33.md → goal2-r78-validation-h33.md
+- round6cc-validation-h34.md → goal2-r79-validation-h34.md
+- round6cd-validation-h35.md → goal2-r80-validation-h35.md
+- round6ce-validation-h36.md → goal2-r81-validation-h36.md
+- round6cf-validation-h37.md → goal2-r82-validation-h37.md
+- round6cg-validation-h38.md → goal2-r83-validation-h38.md
+- round6ch-validation-h39.md → goal2-r84-validation-h39.md
+- round6ci-validation-h40.md → goal2-r85-validation-h40.md
+- round6cj-validation-h41.md → goal2-r86-validation-h41.md
+- round6ck-validation-h42.md → goal2-r87-validation-h42.md
+- round6cl-validation-h43.md → goal2-r88-validation-h43.md
+- round6cm-validation-h44.md → goal2-r89-validation-h44.md
+- round6cn-validation-h45.md → goal2-r90-validation-h45.md
+- round6co-validation-h46.md → goal2-r91-validation-h46.md
+- round6cp-validation-h47.md → goal2-r92-validation-h47.md
+- round6cq-validation-h50.md → goal2-r93-validation-h50.md
+- round6cr-validation-h51.md → goal2-r94-validation-h51.md
+- round6cs-validation-h1.md → goal2-r95-validation-h1.md
+- round6ct-validation-h8-2.md → goal2-r96-validation-h8-2.md
+- round6cu-validation-h9-2.md → goal2-r97-validation-h9-2.md
+- round6cv-validation-h10-2.md → goal2-r98-validation-h10-2.md
+- round6cw-validation-h13-2.md → goal2-r99-validation-h13-2.md
+- round6cx-validation-h15-2.md → goal2-r100-validation-h15-2.md
+- round6cy-validation-h16-2.md → goal2-r101-validation-h16-2.md
+- round6cz-validation-h17-2.md → goal2-r102-validation-h17-2.md
+- round6da-validation-h18-2.md → goal2-r103-validation-h18-2.md
+- round6db-validation-h19-2.md → goal2-r104-validation-h19-2.md
+- round6dc-validation-h20-2.md → goal2-r105-validation-h20-2.md
+- round6dd-validation-h21-2.md → goal2-r106-validation-h21-2.md
+- round6de-validation-h22-2.md → goal2-r107-validation-h22-2.md
+- round6df-validation-h23-2.md → goal2-r108-validation-h23-2.md
+- round6dg-validation-h24-2.md → goal2-r109-validation-h24-2.md
+- round6dh-validation-h25-2.md → goal2-r110-validation-h25-2.md
+- round6di-validation-h26-2.md → goal2-r111-validation-h26-2.md
+- round6dj-validation-h27-2.md → goal2-r112-validation-h27-2.md
+- round6dk-validation-h28-2.md → goal2-r113-validation-h28-2.md
+- round6dl-validation-h29-3.md → goal2-r114-validation-h29-3.md
+- round6dm-validation-h30-2.md → goal2-r115-validation-h30-2.md
+- round6dn-validation-h31-2.md → goal2-r116-validation-h31-2.md
+- round6do-validation-h32-2.md → goal2-r117-validation-h32-2.md
+- round6dp-validation-h33-2.md → goal2-r118-validation-h33-2.md
+- round6dq-validation-h34-2.md → goal2-r119-validation-h34-2.md
+- round6dr-validation-h35-2.md → goal2-r120-validation-h35-2.md
+- round6ds-validation-h36-2.md → goal2-r121-validation-h36-2.md
+- round6dt-validation-h37-2.md → goal2-r122-validation-h37-2.md
+- round6du-validation-h38-2.md → goal2-r123-validation-h38-2.md
+- round6dv-validation-h39-2.md → goal2-r124-validation-h39-2.md
+- round6dw-validation-h40-2.md → goal2-r125-validation-h40-2.md
+- round6dx-validation-h41-2.md → goal2-r126-validation-h41-2.md
+- round6dy-validation-h42-2.md → goal2-r127-validation-h42-2.md
+- round6dz-validation-h43-2.md → goal2-r128-validation-h43-2.md
+- round6ea-validation-h44-2.md → goal2-r129-validation-h44-2.md
+- round6eb-validation-h45-2.md → goal2-r130-validation-h45-2.md
+- round6ec-validation-h46-2.md → goal2-r131-validation-h46-2.md
+- round6ed-validation-h47-2.md → goal2-r132-validation-h47-2.md
+- round6ee-validation-h48-2.md → goal2-r133-validation-h48-2.md
+- round6ef-validation-h49-2.md → goal2-r134-validation-h49-2.md
+- round6eg-validation-h50-2.md → goal2-r135-validation-h50-2.md
+- round6eh-validation-h51-2.md → goal2-r136-validation-h51-2.md
+- round6ei-validation-h1-3.md → goal2-r137-validation-h1-3.md
+- round6ej-validation-h8-3.md → goal2-r138-validation-h8-3.md
+- round6ek-validation-h9-3.md → goal2-r139-validation-h9-3.md
+- round6el-validation-h10-3.md → goal2-r140-validation-h10-3.md
+- round6em-validation-h13-3.md → goal2-r141-validation-h13-3.md
+- round6en-validation-h15-3.md → goal2-r142-validation-h15-3.md
+- round6eo-validation-h16-3.md → goal2-r143-validation-h16-3.md
+- round6ep-validation-h17-3.md → goal2-r144-validation-h17-3.md
+- round6eq-validation-h20-3.md → goal2-r145-validation-h20-3.md
+- round6er-validation-h21-3.md → goal2-r146-validation-h21-3.md
+- round6es-validation-h22-3.md → goal2-r147-validation-h22-3.md
+- round6et-validation-h23-3.md → goal2-r148-validation-h23-3.md
+- round6eu-validation-h24-3.md → goal2-r149-validation-h24-3.md
+- round6ev-validation-h25-3.md → goal2-r150-validation-h25-3.md
+- round6ew-validation-h26-3.md → goal2-r151-validation-h26-3.md
+- round6ex-validation-h27-3.md → goal2-r152-validation-h27-3.md
+- round6ey-validation-h28-3.md → goal2-r153-validation-h28-3.md
+- round6ez-validation-h29-4.md → goal2-r154-validation-h29-4.md
+- round6f0-validation-h30-3.md → goal2-r155-validation-h30-3.md
+- round6f1-validation-h31-3.md → goal2-r156-validation-h31-3.md
+- round6f2-validation-h32-3.md → goal2-r157-validation-h32-3.md
+- round6f3-validation-h33-3.md → goal2-r158-validation-h33-3.md
+- round6f4-validation-h34-3.md → goal2-r159-validation-h34-3.md
+- round6f5-validation-h35-3.md → goal2-r160-validation-h35-3.md
+- round6f6-validation-h36-3.md → goal2-r161-validation-h36-3.md
+- round6f7-validation-h37-3.md → goal2-r162-validation-h37-3.md
+- round6f8-validation-h38-3.md → goal2-r163-validation-h38-3.md
+
+## 未改名（保留旧名）
+
+以下 20 个轮次笔记在 checkpoint.md 中没有编入「第 N 轮」序号（主题轮次阶段产物；跨场系列编号自 round6 起算，round6c 为系列未编号轮次），按改名纪律不猜轮次、保留旧名：
+
+- round1-tech-survey.md（保留旧名）
+- round2-memory-retrieval-check.md（保留旧名）
+- round2b-memory-retrieval-check-2.md（保留旧名）
+- round2c-memory-worst-case.md（保留旧名）
+- round3-persona-consistency.md（保留旧名）
+- round3b-belief-check.md（保留旧名）
+- round4-emotion-state.md（保留旧名）
+- round4b-five-values-quadruplets.md（保留旧名）
+- round4c-five-values-trajectory.md（保留旧名）
+- round5-embodiment-continuity.md（保留旧名）
+- round5b-embodiment-recheck.md（保留旧名）
+- round5c-embodiment-shortline-verify.md（保留旧名）
+- round5d-embodiment-retest-2.md（保留旧名）
+- round5e-embodiment-retest-3.md（保留旧名）
+- round5f-embodiment-retest-4.md（保留旧名）
+- round5g-embodiment-retest-5.md（保留旧名）
+- round5h-embodiment-retest-6.md（保留旧名）
+- round5i-embodiment-retest-7.md（保留旧名）
+- round5j-embodiment-opening-checkin.md（保留旧名）
+- round6c-mentor-mdrp-methods.md（保留旧名）
+
+非轮次文档（selfcheck-*、self-knowledge-*、persona-*、digest.md、l775-*、probe-results.md）与框架文件（checkpoint.md、conclusions.md）不改名。
+
+## 二期：编号前阶段
+
+一期保留旧名的 20 个编号前阶段笔记，按格式规范 r0 条款改名（r0 只表「编号前」，原有标识原样保留）：
+
+- round1-tech-survey.md → goal2-r0-1-tech-survey.md
+- round2-memory-retrieval-check.md → goal2-r0-2-memory-retrieval-check.md
+- round2b-memory-retrieval-check-2.md → goal2-r0-2b-memory-retrieval-check-2.md
+- round2c-memory-worst-case.md → goal2-r0-2c-memory-worst-case.md
+- round3-persona-consistency.md → goal2-r0-3-persona-consistency.md
+- round3b-belief-check.md → goal2-r0-3b-belief-check.md
+- round4-emotion-state.md → goal2-r0-4-emotion-state.md
+- round4b-five-values-quadruplets.md → goal2-r0-4b-five-values-quadruplets.md
+- round4c-five-values-trajectory.md → goal2-r0-4c-five-values-trajectory.md
+- round5-embodiment-continuity.md → goal2-r0-5-embodiment-continuity.md
+- round5b-embodiment-recheck.md → goal2-r0-5b-embodiment-recheck.md
+- round5c-embodiment-shortline-verify.md → goal2-r0-5c-embodiment-shortline-verify.md
+- round5d-embodiment-retest-2.md → goal2-r0-5d-embodiment-retest-2.md
+- round5e-embodiment-retest-3.md → goal2-r0-5e-embodiment-retest-3.md
+- round5f-embodiment-retest-4.md → goal2-r0-5f-embodiment-retest-4.md
+- round5g-embodiment-retest-5.md → goal2-r0-5g-embodiment-retest-5.md
+- round5h-embodiment-retest-6.md → goal2-r0-5h-embodiment-retest-6.md
+- round5i-embodiment-retest-7.md → goal2-r0-5i-embodiment-retest-7.md
+- round5j-embodiment-opening-checkin.md → goal2-r0-5j-embodiment-opening-checkin.md
+- round6c-mentor-mdrp-methods.md → goal2-r0-6c-mentor-mdrp-methods.md

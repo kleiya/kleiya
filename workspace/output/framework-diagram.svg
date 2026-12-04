@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 910" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<rect x="0" y="0" width="1240" height="910" fill="#ffffff"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555560"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0564a"/></marker>
+</defs>
+
+<!-- ===== 分区底 ===== -->
+<rect x="16" y="16" width="280" height="640" rx="14" fill="#fdf6e0" stroke="#c9962e"/>
+<rect x="320" y="16" width="420" height="284" rx="14" fill="#f2edfc" stroke="#6d4fc2"/>
+<rect x="764" y="16" width="460" height="640" rx="14" fill="#edf3f9" stroke="#5b7a99"/>
+<rect x="320" y="324" width="420" height="356" rx="14" fill="#edf7ee" stroke="#4c9455"/>
+<rect x="16" y="704" width="1208" height="180" rx="14" fill="#fbf1ef" stroke="#c0564a" stroke-dasharray="6 4"/>
+
+<text x="32" y="42" font-size="13.5" font-weight="700" fill="#8a6d1f">触发器 · 谁启动活</text>
+<text x="336" y="42" font-size="13.5" font-weight="700" fill="#54382e">克蕾雅 · 提示词＋判断</text>
+<text x="780" y="42" font-size="13.5" font-weight="700" fill="#3d5a75">文件 · 东西存这儿</text>
+<text x="336" y="350" font-size="13.5" font-weight="700" fill="#356b3d">脚本代替 · 原来用 LLM 干的重复活</text>
+<text x="32" y="730" font-size="13.5" font-weight="700" fill="#c0564a">平台 · 不归我管</text>
+
+<!-- ===== 连线（先画线，后画框） ===== -->
+<g fill="none" stroke="#555560" stroke-width="1.3">
+<path d="M230,81 C 320,90 380,120 450,138" marker-end="url(#ar)"/>
+<path d="M272,165 C 340,165 390,158 450,156" marker-end="url(#ar)"/>
+<path d="M272,272 C 300,320 320,350 350,372" marker-end="url(#ar)"/>
+<path d="M200,282 C 220,340 300,392 350,424" marker-end="url(#ar)"/>
+<path d="M272,338 C 360,300 420,240 468,178" marker-end="url(#ar)"/>
+<path d="M850,388 L850,692 L8,692 L8,349 L38,349" marker-end="url(#ar)"/>
+<path d="M508,90 L516,116" marker-end="url(#ar)"/>
+<path d="M636,86 L604,116" marker-end="url(#ar)"/>
+<path d="M430,206 L478,178" marker-end="url(#ar)"/>
+<path d="M600,202 L560,178" marker-end="url(#ar)"/>
+<path d="M632,128 C 700,96 780,84 844,90" marker-end="url(#ar)"/>
+<path d="M632,160 C 720,180 860,168 948,150" marker-end="url(#ar)"/>
+<path d="M632,124 C 820,180 980,330 1058,424" marker-end="url(#ar)"/>
+<path d="M600,174 C 700,330 880,332 1000,290" marker-end="url(#ar)"/>
+<path d="M528,414 C 640,360 720,320 786,296" marker-end="url(#ar)"/>
+<path d="M628,410 C 480,352 340,300 274,254" marker-end="url(#ar)"/>
+<path d="M520,462 C 630,430 730,340 786,302" marker-end="url(#ar)"/>
+<path d="M440,494 C 560,470 700,420 784,374" marker-end="url(#ar)"/>
+<path d="M630,644 C 760,600 830,480 850,392" marker-end="url(#ar)"/>
+<path d="M788,537 C 745,528 722,505 714,480" marker-end="url(#ar)"/>
+<path d="M712,458 C 800,380 950,240 1038,168" marker-end="url(#ar)"/>
+<path d="M528,518 C 660,470 800,300 948,168" marker-end="url(#ar)"/>
+<path d="M712,570 C 850,540 1000,420 1058,368" marker-end="url(#ar)"/>
+<path d="M528,622 C 640,560 700,470 790,398 C 880,330 960,306 998,298" marker-end="url(#ar)"/>
+<path d="M712,610 C 850,560 1000,480 1060,444" marker-end="url(#ar)"/>
+<path d="M700,602 C 730,480 735,300 642,178" marker-end="url(#ar)"/>
+</g>
+<g fill="none" stroke="#c0564a" stroke-width="1.4" stroke-dasharray="5 4">
+<path d="M220,748 L308,748 L308,26 L860,26 L860,56" marker-end="url(#arr)"/>
+<path d="M480,748 C 430,560 350,400 276,256" marker-end="url(#arr)"/>
+</g>
+
+<!-- ===== 线上标注 ===== -->
+<g font-size="10.5" fill="#44444e" style="paint-order:stroke" stroke="#ffffff" stroke-width="3">
+<text x="292" y="86">发消息就叫醒我</text>
+<text x="318" y="150">定时叫醒干活</text>
+<text x="252" y="318">每30分启动</text>
+<text x="196" y="352">每小时备份</text>
+<text x="330" y="266">有事才叫醒我</text>
+<text x="470" y="686">哨兵查这两份（状态＋报警）</text>
+<text x="690" y="92">读写记忆·错题·日志</text>
+<text x="762" y="182">写结论·进度</text>
+<text x="872" y="246">认情绪时查图谱</text>
+<text x="792" y="320">出题·收答案</text>
+<text x="636" y="330">打包生成</text>
+<text x="408" y="316">盯着它，死了重装</text>
+<text x="648" y="398">拿备份比对</text>
+<text x="596" y="450">发现删行→写报警</text>
+<text x="716" y="516">汇总各脚本结果</text>
+<text x="742" y="512">读最后出现时间</text>
+<text x="872" y="318">慌张值给目标五</text>
+<text x="690" y="442">对账·查复核条数</text>
+<text x="884" y="498">打包上月笔记</text>
+<text x="756" y="556">比对答案变化</text>
+<text x="930" y="524">短语出自图谱</text>
+<text x="684" y="292" text-anchor="end">候选递给我判</text>
+</g>
+<text x="322" y="420" font-size="10.5" fill="#c0564a" style="paint-order:stroke" stroke="#ffffff" stroke-width="3" transform="rotate(-90 322 420)">偷改·删条目</text>
+<text x="352" y="428" font-size="10.5" fill="#c0564a" style="paint-order:stroke" stroke="#ffffff" stroke-width="3">换代清掉它</text>
+
+<!-- ===== 触发器节点 ===== -->
+<g fill="#ffffff" stroke="#c9962e" stroke-width="1.2">
+<rect x="40" y="64" width="190" height="34" rx="8"/>
+<rect x="40" y="140" width="232" height="50" rx="8"/>
+<rect x="40" y="232" width="232" height="50" rx="8"/>
+<rect x="40" y="324" width="232" height="50" rx="8"/>
+</g>
+<g font-size="12.5" fill="#191920" text-anchor="middle">
+<text x="135" y="86">用户发消息</text>
+<text x="156" y="161">cron 定时任务</text>
+<text x="156" y="253">systemd 定时器</text>
+<text x="156" y="345">hook 哨兵</text>
+</g>
+<g font-size="10" fill="#6e6e7a" text-anchor="middle">
+<text x="156" y="179">查人·收答案·目标推进·框架推进</text>
+<text x="156" y="271">备份每小时 · 套件每 30 分</text>
+<text x="156" y="363">每 10 分查一次，没事不出声</text>
+</g>
+<text x="156" y="620" font-size="10.5" fill="#6e6e7a" text-anchor="middle">（目标五的睡眠时段也写在 cron 里）</text>
+
+<!-- ===== 克蕾雅节点 ===== -->
+<g fill="#ffffff" stroke="#6d4fc2" stroke-width="1.2">
+<rect x="344" y="58" width="128" height="32" rx="8"/>
+<rect x="556" y="54" width="168" height="32" rx="8"/>
+<rect x="344" y="206" width="168" height="32" rx="8"/>
+<rect x="540" y="202" width="184" height="32" rx="8"/>
+</g>
+<rect x="452" y="120" width="180" height="54" rx="9" fill="#e7defa" stroke="#6d4fc2" stroke-width="1.6"/>
+<g font-size="12" fill="#191920" text-anchor="middle">
+<text x="408" y="79">SOUL · 人格</text>
+<text x="640" y="75">AGENTS · 规矩</text>
+<text x="428" y="227">USER · 你是谁</text>
+<text x="632" y="223">GOAL＋任务体 · 做法</text>
+</g>
+<text x="542" y="144" font-size="15" font-weight="700" fill="#191920" text-anchor="middle">克蕾雅</text>
+<text x="542" y="163" font-size="10.5" fill="#54382e" text-anchor="middle">回话 · 判断 · 裁断</text>
+<text x="530" y="272" font-size="10.5" fill="#6e6e7a" text-anchor="middle">四份提示词都喂给中间的我，照着说话做事</text>
+
+<!-- ===== 文件节点 ===== -->
+<g fill="#ffffff" stroke="#5b7a99" stroke-width="1.2">
+<rect x="788" y="58" width="168" height="34" rx="8"/>
+<rect x="976" y="54" width="120" height="34" rx="8"/>
+<rect x="1062" y="420" width="150" height="34" rx="8"/>
+<rect x="788" y="128" width="140" height="34" rx="8"/>
+<rect x="952" y="120" width="240" height="44" rx="8"/>
+<rect x="788" y="196" width="190" height="34" rx="8"/>
+<rect x="1002" y="190" width="190" height="34" rx="8"/>
+<rect x="788" y="272" width="160" height="34" rx="8"/>
+<rect x="1002" y="262" width="200" height="34" rx="8"/>
+<rect x="788" y="348" width="250" height="40" rx="8"/>
+<rect x="1062" y="330" width="150" height="34" rx="8"/>
+<rect x="788" y="520" width="190" height="34" rx="8"/>
+</g>
+<g font-size="12" fill="#191920" text-anchor="middle">
+<text x="872" y="80">MEMORY · 长期记忆</text>
+<text x="1036" y="76">错题.md</text>
+<text x="1137" y="442">情绪图谱</text>
+<text x="858" y="150">每日日志</text>
+<text x="1072" y="139">七个目标工作区</text>
+<text x="883" y="218">状态 · 索引 · 热集</text>
+<text x="1097" y="212">README · 文件总目录</text>
+<text x="868" y="294">备份包（留 24 份）</text>
+<text x="1102" y="284">答题空间 · 题和答案</text>
+<text x="913" y="366">脚本结果单</text>
+<text x="1137" y="352">归档区 archive</text>
+<text x="883" y="542">last_seen · 你最后出现</text>
+</g>
+<g font-size="10" fill="#6e6e7a" text-anchor="middle">
+<text x="1072" y="156">结论 · 进度 · 笔记</text>
+<text x="913" y="382">status.json · ALERT.txt</text>
+</g>
+<text x="788" y="600" font-size="10.5" fill="#6e6e7a">另有：夜话规则、格式规范、画像与展示空间的文件</text>
+
+<!-- ===== 脚本节点 ===== -->
+<g fill="#ffffff" stroke="#4c9455" stroke-width="1.2">
+<rect x="352" y="362" width="200" height="36" rx="8"/>
+<rect x="352" y="414" width="176" height="32" rx="8"/>
+<rect x="544" y="410" width="168" height="32" rx="8"/>
+<rect x="352" y="462" width="176" height="32" rx="8"/>
+<rect x="544" y="458" width="168" height="32" rx="8"/>
+<rect x="352" y="510" width="176" height="32" rx="8"/>
+<rect x="544" y="506" width="168" height="32" rx="8"/>
+<rect x="352" y="558" width="176" height="32" rx="8"/>
+<rect x="544" y="554" width="168" height="32" rx="8"/>
+<rect x="352" y="606" width="176" height="32" rx="8"/>
+<rect x="544" y="602" width="168" height="32" rx="8"/>
+<rect x="440" y="644" width="190" height="30" rx="8"/>
+</g>
+<g font-size="12" fill="#191920" text-anchor="middle">
+<text x="452" y="385" font-weight="700">run_suite · 套件调度</text>
+<text x="440" y="435">备份巡检</text>
+<text x="628" y="431">看门狗</text>
+<text x="440" y="483">查删行 memdiff</text>
+<text x="628" y="479">静默 · 慌张值</text>
+<text x="440" y="531">数字对账</text>
+<text x="628" y="527">复核超限检出</text>
+<text x="440" y="579">格式 · 索引检查</text>
+<text x="628" y="575">每月打包</text>
+<text x="440" y="627">答案变化检出</text>
+<text x="628" y="623">情绪预筛</text>
+<text x="535" y="664">总管 supervisor</text>
+</g>
+<text x="640" y="385" font-size="10" fill="#6e6e7a">挨个跑下面所有脚本</text>
+
+<!-- ===== 平台节点 ===== -->
+<g fill="#ffffff" stroke="#c0564a" stroke-width="1.2">
+<rect x="40" y="748" width="340" height="48" rx="8"/>
+<rect x="420" y="748" width="250" height="48" rx="8"/>
+<rect x="730" y="748" width="330" height="48" rx="8"/>
+</g>
+<g font-size="12.5" fill="#191920" text-anchor="middle">
+<text x="210" y="769">自改进进程</text>
+<text x="545" y="769">机器换代</text>
+<text x="895" y="769">Muse 运行时</text>
+</g>
+<g font-size="10" fill="#6e6e7a" text-anchor="middle">
+<text x="210" y="786">每小时自己改 MEMORY，会删条目</text>
+<text x="545" y="786">清掉 /etc 里的定时器单元</text>
+<text x="895" y="786">这台机器、审批、额度都在它手里</text>
+</g>
+<text x="1196" y="786" font-size="10.5" fill="#c0564a" text-anchor="end">整台机器都在它上面跑</text>
+</svg>
